@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servicio cena fin de año</title>
+<meta name="claude:search" content="Propuesta visual de servicio para una cena de fin de año de 165 personas en un bar. Muestra el plano del salón con las mesas agrupadas por sector de color, una simulación animada de once garzones llevando los platos desde cocina, cuánto esperan en el pase, el itinerario de la noche y los pendientes. Parecido a una minuta de producción de eventos o un plan de sala de banquetes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0d1d18;--panel:#14302a;--line:#24473e;--ink:#eef6f1;--mute:#9fbdb1;--mint:#43f0b4;--wood:#b8763f;--rojo:#e5322d;--azul:#2a78e0;--verde:#1fb36d;--morado:#9046c4;--amarillo:#f2c318;--cocina:#ff7a1a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,46px);margin-bottom:8px}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.intro{background:#0f2a22;position:relative;overflow:hidden;padding-top:0}
+.bulbs{display:block;width:100%;height:70px;margin-bottom:10px}
+.intro .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,48px);align-items:end}
+.logo{display:block;width:clamp(110px,14vw,160px);height:auto;margin-bottom:16px}
+.intro h1{font-size:clamp(40px,6vw,72px);color:var(--ink)}
+.intro h1 span{display:block;color:var(--mint)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.meta span{background:#16382e;border:1px solid #24473e;border-radius:18px;padding:6px 12px;font-size:14px}
+.meta b{color:var(--mint);font-weight:600}
+.intro p{max-width:62ch;color:#cfe3da;margin:0 0 10px}
+.sign{font-weight:700;color:var(--ink);margin-top:14px}
+.sign small{display:block;font-weight:400;color:var(--mute)}
+.kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kpi div{background:#16382e;border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font:900 clamp(34px,4.5vw,48px)/1 "Big Shoulders Display",Impact,sans-serif;color:var(--mint)}
+.kpi small{color:#cfe3da;font-size:14px}
+.kpi .warn b{color:var(--amarillo)}
+.nav{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);background:#0a1713;position:sticky;top:0;z-index:5}
+.nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;padding:8px 14px;border-radius:18px;background:var(--panel)}
+.nav a:focus-visible{outline:3px solid var(--amarillo)}
+@media(max-width:900px){.nav{position:static}.intro .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.glow{animation:gl 3.2s ease-in-out infinite alternate}.glow:nth-child(3n){animation-delay:1.1s}.glow:nth-child(4n){animation-delay:2s}}
+@keyframes gl{from{opacity:.55}to{opacity:1}}
+</style>
+<section class="band intro">
+ <svg class="bulbs" id="bulbs" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"></svg>
+ <div class="wrap">
+  <div>
+   <img class="logo" src="logo.png" alt="Crápula Cervecería Artesanal" width="160" height="160">
+   <h1>Propuesta de servicio<span>Cena de fin de año</span></h1>
+   <div class="meta"><span><b>Para</b> Patricio Monsalve y Fabiola Sanhueza</span><span><b>De</b> Alan Vergara, líder de equipo</span><span><b>Evento</b> viernes 18 de diciembre</span><span><b>Fecha</b> 15 de diciembre de 2026</span></div>
+   <p>Estimados Patricio y Fabiola:</p>
+   <p>Les presento mi propuesta para el servicio de sala: distribución de mesas, equipo por sector, tiempos de servicio y coordinación con barra, cocina y seguridad. El objetivo es atender a los 165 invitados con un nivel superior al habitual.</p>
+   <p>Quedo atento a sus comentarios.</p>
+   <p class="sign">Alan Vergara<small>Crápula, Concepción</small></p>
+  </div>
+  <div class="kpi">
+   <div><b>165</b><small>invitados en 22 grupos de mesas</small></div>
+   <div><b>11</b><small>garzones y yo en el pase</small></div>
+   <div><b>22:00</b><small>fondo servido, con cocina a 10 platos/min</small></div>
+   <div><b>70</b><small>autos con 3 guardias</small></div>
+   <div class="warn" style="grid-column:1/-1"><b>2</b><small>puntos de la cotización por resolver con barra: vino y destilados</small></div>
+  </div>
+ </div>
+</section>
+<nav class="nav" aria-label="Secciones"><a href="#plano">Plano y fondo</a><a href="#tiempos">Tiempos</a><a href="#noche">La noche</a><a href="#equipo">Equipo</a><a href="#flujo">Flujo</a><a href="#barra">Barra</a><a href="#cotizacion">Cotización</a><a href="#pendientes">Pendientes</a><a href="#guardias">Guardias</a></nav>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,4vw,44px);align-items:start}
+.ht{font-size:clamp(36px,4.6vw,52px)}
+.hero h1 span{display:block;font-size:.5em;color:var(--mute);font-weight:700}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0}
+.facts div{background:var(--panel);border-radius:10px;padding:12px 14px}
+.facts b{display:block;font:900 clamp(28px,4vw,40px)/1 "Big Shoulders Display",Impact,sans-serif;color:var(--mint)}
+.facts small{color:var(--mute);font-size:14px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ctrl p{margin:0;color:var(--mute);font-size:14px;width:100%}
+.ctrl button{font:600 15px Figtree,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.ctrl button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ctrl #play{background:var(--mint);color:#06261b;border-color:var(--mint)}
+button:focus-visible{outline:3px solid var(--amarillo);outline-offset:2px}
+.groups{margin-top:20px;font-size:14px;color:var(--mute)}
+.groups b{color:var(--ink)}
+.plan{background:#081410;border-radius:16px;padding:10px;margin:0}
+.plan svg{display:block;width:100%;height:auto}
+.hud{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:6px 8px 4px;font-weight:600}
+.hud b{font:900 clamp(22px,3.4vw,30px)/1 "Big Shoulders Display",Impact,sans-serif;color:var(--mint)}
+.hud div:nth-child(2) b{color:var(--cocina)}
+.hud span{color:var(--mute);font-size:13px;display:block}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;padding:6px 8px 2px;font-size:13px;color:var(--mute)}
+.key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band" id="plano">
+ <div class="wrap hero">
+  <div>
+   <h2 class="ht">Mesas y servicio del fondo</h2>
+   <div class="facts">
+    <div><b>165</b><small>invitados en 22 grupos de mesas</small></div>
+    <div><b>11</b><small>garzones, y Alan en el pase</small></div>
+    <div><b id="fEnd">22:00</b><small>fondo servido con cocina a 10/min</small></div>
+   </div>
+   <div class="ctrl" role="group" aria-label="Ritmo de cocina">
+    <p>Ritmo de emplatado en cocina</p>
+    <button data-r="8" aria-pressed="false">8 platos/min</button>
+    <button data-r="10" aria-pressed="true">10 platos/min</button>
+    <button data-r="12" aria-pressed="false">12 con 4.ª persona</button>
+    <button id="play">Simular el fondo</button>
+   </div>
+   <p class="groups"><b>17 grupos de 3 mesas</b> (8 personas) y <b>5 de 2 mesas</b> (6): 166 puestos. Las mesas largas no se usan. Se necesitan 61 mesas y hay 56: faltan 5.</p>
+  </div>
+  <figure class="plan">
+   <div class="hud">
+    <div><span>Hora</span><b id="clock">21:45</b></div>
+    <div><span>Listos en el pase</span><b id="ready">30</b></div>
+    <div style="text-align:end"><span>Servidos</span><b id="served">0 / 165</b></div>
+   </div>
+   <svg id="map" viewBox="0 0 450 415" role="img" aria-label="Plano del salón con las mesas agrupadas por sector y los garzones llevando platos desde cocina"></svg>
+   <div class="key"><span><i style="background:#3d4845"></i>Puesto sin plato</span><span><i style="background:var(--mint)"></i>Puesto servido (color del sector)</span><span>Círculos con iniciales: garzones</span></div>
+  </figure>
+ </div>
+</header>
+
+<style>
+.res{background:var(--panel)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin-bottom:14px}
+.leg i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:6px;vertical-align:0}
+.rows{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr) 92px;gap:12px;align-items:center}
+.row span{font-weight:700;line-height:1.2}
+.row span small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.stk{display:flex;height:22px;border-radius:6px;overflow:hidden;background:var(--bg)}
+.stk i{height:100%}
+.row em{font-style:normal;font-weight:700;text-align:end;line-height:1.2}
+.row em small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.note{color:var(--mute);font-size:14px;margin-top:16px;max-width:75ch}
+@media(max-width:560px){.row{grid-template-columns:96px minmax(0,1fr) 70px;gap:8px}}
+</style>
+<section class="band res" id="tiempos">
+ <div class="wrap">
+  <h2 id="rTitle">Cocina marca el ritmo; la sala espera en el pase</h2>
+  <p class="lead" id="rLead"></p>
+  <div class="leg"><span><i style="background:var(--mint)"></i>Caminando</span><span><i style="background:#8fd8bd"></i>Sirviendo en la mesa</span><span><i style="background:#c9a13b"></i>Recogiendo en el pase</span><span><i style="background:#3a5a50"></i>Esperando platos</span></div>
+  <div class="rows" id="rows"></div>
+  <p class="note">Supuestos: 30 fondos listos al inicio, 4 platos por viaje (3 en bandeja y 1 en la mano), 0,9 m/s caminando y 5 segundos por plato. Distancias estimadas desde el plano.</p>
+ </div>
+</section>
+
+<style>
+.rail{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:18px 0 6px}
+.railtxt{display:flex;justify-content:space-between;color:var(--mute);font-size:14px;gap:10px}
+.stops{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:20px}
+.stops div{border-top:3px solid var(--line);padding-top:8px}
+.stops b{font:900 26px/1 "Big Shoulders Display",Impact,sans-serif;display:block}
+.stops small{color:var(--mute);font-size:13px}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:28px}
+.menu div{background:var(--panel);border-radius:12px;padding:16px}
+.menu h3{font-size:24px;margin-bottom:6px}
+.menu ul{margin:0;padding-left:18px}
+.menu li{margin:2px 0}
+.warn{color:var(--amarillo);font-weight:600;margin:8px 0 0}
+</style>
+<section class="band">
+ <div class="wrap">
+  <h2 id="noche">La noche parte en el Templo y sigue en el salón</h2>
+  <div class="rail" aria-hidden="true"><div style="flex:90;background:var(--wood)"></div><div style="flex:180;background:var(--mint)"></div></div>
+  <div class="railtxt"><span>Templo, 20:00 a 21:30</span><span>Salón, 21:30 a 00:30</span></div>
+  <div class="stops" id="stops"></div>
+  <div class="menu">
+   <div><h3>Cóctel</h3><ul><li>2 tragos de coctelería: pisco sour, mojito, Aperol y clásicos de la casa</li><li>Bocados: quesadilla, cucharas de ceviche, tostadas con carne, brocheta caprese y fruta</li><li>DJ</li></ul></div>
+   <div><h3>Fondo a elección</h3><ul><li>Lomo liso en demi glace, 200 g</li><li>Salmón en salsa de mariscos, 200 g</li><li>Vegetariano: vegetales y setas con maní y chimichurri</li></ul><p class="warn">Alérgenos: mariscos en el salmón y maní en el vegetariano.</p></div>
+   <div><h3>Después</h3><ul><li>Postre, por confirmar</li><li>Café o bajativo</li><li>2 rondas de destilados</li><li>Banda de jazz en la cena; DJ después</li></ul><p class="warn">La cena no incluye vino.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.tm{background:var(--panel)}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.sec{border-radius:14px;padding:16px;background:var(--bg);border-top:6px solid var(--c)}
+.sec h3{font-size:30px;color:var(--c)}
+.sec .n{color:var(--mute);font-size:14px;margin:2px 0 10px}
+.sec ul{list-style:none;margin:0 0 10px;padding:0}
+.sec li{padding:4px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px}
+.sec li b{font-weight:700}
+.sec li.tbd b{color:var(--mute);font-weight:400;font-style:italic}
+.sec li small{color:var(--mute);font-size:13px;text-align:end}
+.sec p{margin:0;font-size:14px;color:var(--mute)}
+.lider{margin-top:14px;background:var(--mint);color:#06261b;border-radius:14px;padding:16px 18px;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline}
+.lider b{font:900 28px/1 "Big Shoulders Display",Impact,sans-serif}
+.out{margin-top:14px;color:var(--mute);font-size:15px}
+</style>
+<section class="band tm" id="equipo">
+ <div class="wrap">
+  <h2>Once garzones en cinco sectores, Alan en el pase</h2>
+  <p class="lead">8 confirmados, Lucía preconfirmada y 3 por confirmar. Las más nuevas toman un solo grupo chico, junto a Claudia y Felipe.</p>
+  <div class="team" id="team"></div>
+  <div class="lider"><b>Alan Vergara</b><span>Líder en el pase: llama cada sector y coordina con cocina, barra, DJ y animación. Sin mesas a cargo.</span></div>
+  <p class="out"><b>Reserva:</b> una segunda garzona del curso de Angelina, por si alguien falla.</p>
+  <p class="out">Fuera de sala: barra con Rosita y 5 personas, cocina con Tomi y 3 personas emplatando (proteína, guarnición y salsa), y 3 guardias en los estacionamientos.</p>
+ </div>
+</section>
+
+<style>
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s;list-style:none;padding:0;margin:0}
+.flow li{counter-increment:s;background:var(--panel);border-radius:14px;padding:16px}
+.flow li::before{content:counter(s);font:900 34px/1 "Big Shoulders Display",Impact,sans-serif;color:var(--mint);display:block;margin-bottom:4px}
+.flow b{display:block}
+.flow small{color:var(--mute);font-size:14px}
+.rule{margin-top:14px;font-weight:600}
+</style>
+<section class="band">
+ <div class="wrap">
+  <h2 id="flujo">El fondo sale por sector, mesa completa</h2>
+  <p class="lead">Primero los anfitriones; después Verde, Azul, Rojo, Amarillo y Morado.</p>
+  <ol class="flow" id="flow"></ol>
+  <p class="rule">Mientras César habla, no se sirve ni se retira nada.</p>
+ </div>
+</section>
+
+<style>
+.bar2{background:#0a2733}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.bc{background:#0f3444;border-radius:14px;padding:16px}
+.bc h3{font-size:26px;color:#7fd6ff;margin-bottom:6px}
+.bc ul{margin:0;padding-left:18px}
+.bc li{margin:3px 0}
+.bc .big{font:900 36px/1 "Big Shoulders Display",Impact,sans-serif;color:#7fd6ff;display:block;margin-bottom:6px}
+.crew{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:14px}
+.crew div{background:#0f3444;border-radius:12px;padding:12px 14px}
+.crew b{display:block}
+.crew small{color:#9fc6d6;font-size:13px}
+.clash{margin-top:16px;background:#3a2a05;border:2px solid var(--amarillo);border-radius:14px;padding:14px 16px}
+.clash b{color:var(--amarillo)}
+.clash ul{margin:6px 0 0;padding-left:18px}
+</style>
+<section class="band bar2" id="barra">
+ <div class="wrap">
+  <h2>Barra: 5 personas más Rosita dirigiendo</h2>
+  <p class="lead" style="color:#9fc6d6">Propuesta de Rosa Alcántara. Todo el equipo hace mise en place al inicio del turno.</p>
+  <div class="bgrid">
+   <div class="bc"><h3>Cóctel</h3><span class="big">1 a 2</span><ul><li>Cócteles por persona en 1 h 15 min</li><li>Más copas de espumante y spritz, que es lo que más se espera que salga</li><li>Copas para arrendar y comprar ya calculadas</li></ul></div>
+   <div class="bc"><h3>Cena</h3><span class="big">1 a 2</span><ul><li>Copas de vino por persona, de 100 a 150 ml, sin llenar hasta la mitad</li><li>Copa de agua y copa de vino montadas en la mesa, aparte de las del cóctel</li><li>Una jarra de agua por mesa: 22 en total</li><li>Shots y loza arrendados para el café o bajativo</li></ul></div>
+   <div class="bc"><h3>Post cena</h3><span class="big">2 a 3</span><ul><li>Destilados por persona en 1 h 30 min</li><li>No se arriendan vasos: alcanzan los del bar</li></ul></div>
+  </div>
+  <div class="crew">
+   <div><b>Vicente</b><small>Bartender, coctelería</small></div>
+   <div><b>Francisco</b><small>Bartender, coctelería</small></div>
+   <div><b>Felipe Espinoza</b><small>Ayudante: cervezas y destilados</small></div>
+   <div><b>Fernanda Roa</b><small>Ayudante: cervezas y destilados</small></div>
+   <div><b>Matías Alcántara</b><small>Copero: lavado, secado y reposición</small></div>
+   <div><b>Rosa Alcántara</b><small>Dirige, fuera de la operación</small></div>
+  </div>
+  <div class="clash"><b>Dos puntos chocan con la cotización: el vino y los destilados.</b> El detalle está en la comparación que viene a continuación.</div>
+ </div>
+</section>
+
+<style>
+.cmp{background:#2b2106}
+.cmp h2{color:#ffd95a}
+.cmp .lead{color:#d9c58a}
+.tw{overflow-x:auto}
+.cmp table{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th{text-align:left;color:#d9c58a;font-weight:600;font-size:14px;padding:8px 10px;border-bottom:2px solid #5a4613}
+.cmp td{padding:10px;border-bottom:1px solid #4a3a10;vertical-align:top}
+.cmp td:first-child{font-weight:700;color:#ffe9a6}
+.st{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:12px;white-space:nowrap}
+.st.ok{background:#1f5b3f;color:#bff5d9}
+.st.no{background:#7a1d18;color:#ffd2ce}
+.st.add{background:#5a4613;color:#ffe9a6}
+@media(max-width:600px){.cmp table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid #4a3a10}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:#d9c58a;font-weight:400}}
+</style>
+<section class="band cmp" id="cotizacion">
+ <div class="wrap">
+  <h2>Cotización frente a la propuesta de barra</h2>
+  <p class="lead">Lo que el cliente pagó frente a lo que barra planea servir. Los puntos en rojo cambian costos.</p>
+  <div class="tw"><table class="stack"><thead><tr><th>Tema</th><th>Cotización</th><th>Barra (Rosita)</th><th>Estado</th></tr></thead><tbody id="cmpRows"></tbody></table></div>
+ </div>
+</section>
+
+<style>
+.todo{background:var(--panel)}
+.pcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px 32px}
+.pcols h3{font-size:26px;margin-bottom:6px}
+.pl{list-style:none;margin:0;padding:0}
+.pl li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:9px 0;border-bottom:1px solid var(--line)}
+.pl input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--mint)}
+.pl label{font-weight:700;cursor:pointer}
+.pl label.u::after{content:" Urgente";color:var(--amarillo);font-size:13px}
+.pl small{display:block;color:var(--mute);font-size:14px;font-weight:400}
+.pl li.ok label{text-decoration:line-through;opacity:.55}
+footer{padding:20px max(5vw,16px);color:var(--mute);font-size:13px}
+</style>
+<section class="band todo" id="pendientes">
+ <div class="wrap">
+  <h2>Pendientes antes del viernes</h2>
+  <p class="lead">Marca cada punto cuando quede resuelto; se guarda en este dispositivo.</p>
+  <div class="pcols"><div><h3>Preguntar al cliente y a Pato</h3><ul class="pl" id="qs"></ul></div><div><h3>Resolver con el equipo</h3><ul class="pl" id="todo"></ul></div></div>
+ </div>
+</section>
+<style>
+.park{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(18px,3vw,36px);align-items:start}
+.street{background:#081410;border-radius:16px;padding:10px;margin:0}
+.street svg{display:block;width:100%;height:auto}
+.street figcaption{font-size:13px;color:var(--mute);padding:6px 8px 2px}
+.ghud{display:flex;justify-content:space-between;gap:10px;padding:4px 8px 6px;align-items:end}
+.ghud b{font:900 28px/1 "Big Shoulders Display",Impact,sans-serif;color:var(--mint)}
+.ghud span{display:block;color:var(--mute);font-size:13px}
+.ghud button{font:600 15px Figtree,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:0;background:var(--mint);color:#06261b;cursor:pointer}
+.guards{display:grid;gap:12px}
+.gd{background:var(--panel);border-radius:14px;padding:14px 16px;border-left:6px solid var(--c)}
+.gd h3{font-size:28px;color:var(--c)}
+.gd .z{color:var(--mute);font-size:14px;margin:2px 0 8px}
+.gd .cnt{display:flex;align-items:baseline;gap:8px}
+.gd .cnt b{font:900 30px/1 "Big Shoulders Display",Impact,sans-serif}
+.gd .cnt small{color:var(--mute);font-size:14px}
+.gd .bar{height:8px;background:var(--bg);border-radius:4px;margin-top:8px;overflow:hidden}
+.gd .bar i{display:block;height:100%;width:0;background:var(--c)}
+.math{margin-top:14px;font-size:15px;color:var(--mute)}
+.rules{margin-top:12px;background:#2a1730;border:1px solid #e14fd0;border-radius:14px;padding:14px 16px}
+.rules h3{font-size:24px;color:#f3a6e8;margin-bottom:6px}
+.rules ul{margin:0;padding-left:18px}
+.rules li{margin:4px 0;font-size:15px}
+.math b{color:var(--ink)}
+@media(max-width:860px){.park{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band">
+ <div class="wrap">
+  <h2 id="guardias">Tres guardias cuidan 70 autos en la calle</h2>
+  <p class="lead">Que cada invitado sienta que llega a la casa de alguien y que su auto queda cuidado. Cada guardia registra patente y hora, entrega ficha y hace rondas.</p>
+  <div class="park">
+   <figure class="street">
+    <div class="ghud"><div><span>Hora</span><b id="gclock">19:45</b></div><div><span>Autos estacionados</span><b id="gcars">0 / 70</b></div><button id="gplay">Ver la llegada</button></div>
+    <svg id="smap" viewBox="0 370 580 500" role="img" aria-label="Mapa de Caupolicán 1661 con las calles Brasil, Zulaica y Argentina, los autos estacionados y las rondas de los tres guardias"></svg>
+    <figcaption>Calles trazadas desde Google Maps, con el norte hacia arriba. Casa de Salud está a media cuadra, así que el paso de las 00:30 es a pie.</figcaption>
+   </figure>
+   <div>
+    <div class="guards" id="guards"></div>
+    <div class="rules"><h3>Indicaciones para los guardias</h3><ul>
+     <li>Es un evento privado: los autos los cuidan solo nuestros guardias. No se permiten cuidadores informales con chaleco reflectante ni terceros en la cuadra.</li>
+     <li>Los tres con radio, conectados con Alan toda la noche.</li>
+     <li>Cualquier incidente se avisa de inmediato por radio y se actúa según lo acordado.</li>
+     <li>Cada auto se recibe como en una casa: saludo, indicación de dónde estacionar, patente registrada y ficha entregada.</li>
+     <li>Rondas constantes en su tramo hasta que salga el último auto.</li>
+    </ul></div>
+    <p class="math"><b>165 invitados</b> en pareja son unos <b>82 grupos</b>; de ellos, <b>70 en auto</b>. Repartidos entre 3 guardias quedan <b>23 o 24 autos</b> cada uno.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>Propuesta de layout de servicio y dotación de sala, preparada por Alan Vergara para la revisión con Pato.</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const NS='http://www.w3.org/2000/svg';
+const SEC={verde:'Verde',azul:'Azul',rojo:'Rojo',amarillo:'Amarillo',morado:'Morado'};
+const ORD=['verde','azul','rojo','amarillo','morado'];
+const COL=k=>`var(--${k})`;
+
+/* groups: type G4 (2x2, 8), G3 (3 en línea, 8), G2 (2 en línea, 6), P (pared, 4) */
+const G=[
+ ['M1','morado','G2h',165,43,6],['M2','morado','G3',140,85,8],['M3','morado','G3',190,85,8],['M4','morado','G3',140,128,8],['M5','morado','G3',190,128,8],
+ ['A1','amarillo','G2h',284,43,6],['A2','amarillo','G3',260,85,8],['A3','amarillo','G3',310,85,8],['A4','amarillo','G3',260,128,8],['A5','amarillo','G3',310,128,8],
+ ['R1','rojo','G3',128,285,8],['R2','rojo','G3',180,285,8],['R3','rojo','G3',128,327,8],['R4','rojo','G2',180,322,6],
+ ['Z1','azul','G3',238,285,8],['Z2','azul','G3',290,285,8],['Z3','azul','G3',238,327,8],['Z4','azul','G2',290,322,6],
+ ['V1','verde','G3',348,285,8],['V2','verde','G3',400,285,8],['V3','verde','G3',348,327,8],['V4','verde','G2',400,322,5]
+].map(([id,s,t,x,y,p])=>({id,s,t,x,y,p,seats:t[0]=='G'&&t[1]=='2'?6:8}));
+const g=id=>G.find(x=>x.id===id);
+
+/* waiters */
+const W=[
+ ['Claudia Baigorri','Cl','morado',['M2','M4']],['Lucía (preconfirmada)','Lu','morado',['M3','M5']],['Prima de Fernanda Carrasco','Pr','morado',['M1'],1],
+ ['Valentina Risi','Va','amarillo',['A2','A3','A4']],['Hermana de Fernanda Carrasco','He','amarillo',['A1','A5'],1],
+ ['Felipe Contreras','Fe','rojo',['R1','R2','R3']],['Garzona del curso de Angelina','Gc','rojo',['R4'],1],
+ ['Savka Arze','Sa','azul',['Z1','Z3']],['Denise Caripan','De','azul',['Z2','Z4']],
+ ['Fernanda Carrasco','Fd','verde',['V1','V3']],['Angelina Quiñonez','An','verde',['V2','V4']]
+].map(([n,i,s,gs,tbd],k)=>({n,i,s,gs,tbd,k,home:[87,30+k*13.2]}));
+const pax=k=>G.filter(x=>x.s===k).reduce((a,x)=>a+x.p,0);
+const TOTAL=G.reduce((a,x)=>a+x.p,0);
+
+/* draw plan */
+const dims=t=>t=='G2h'?[28,10]:t=='G3'?[14,30]:[14,20];
+function seatPos(x){const[w,h]=dims(x.t),o=[];
+ if(x.t=='G2h'){for(const d of[-7,7])o.push([x.x+d,x.y-h/2-4],[x.x+d,x.y+h/2+4]);o.push([x.x-w/2-4,x.y],[x.x+w/2+4,x.y])}
+ else{const n=x.t=='G3'?3:2;for(let i=0;i<n;i++){const yy=x.y-h/2+5+i*10;o.push([x.x-w/2-4,yy],[x.x+w/2+4,yy])}o.push([x.x,x.y-h/2-4],[x.x,x.y+h/2+4])}
+ return o}
+function groupSvg(x){const[w,h]=dims(x.t);let lines='';
+ if(x.t=='G3'||x.t=='G2'){const n=x.t=='G3'?3:2;for(let i=1;i<n;i++)lines+=`<line x1="${x.x-w/2}" x2="${x.x+w/2}" y1="${x.y-h/2+i*10}" y2="${x.y-h/2+i*10}" stroke="#1d130a" stroke-width=".8"/>`}
+ if(x.t=='G2h')lines=`<line x1="${x.x}" x2="${x.x}" y1="${x.y-h/2}" y2="${x.y+h/2}" stroke="#1d130a" stroke-width=".8"/>`;
+ return `<g>${seatPos(x).map((p,i)=>`<circle id="s-${x.id}-${i}" cx="${p[0]}" cy="${p[1]}" r="2.7" fill="#3d4845"/>`).join('')}<rect x="${x.x-w/2}" y="${x.y-h/2}" width="${w}" height="${h}" rx="1.5" fill="#6b4425" stroke="var(--${x.s})" stroke-width="1"/>${lines}</g>`}
+const zone=(k,x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="var(--${k})" fill-opacity=".09" stroke="var(--${k})" stroke-opacity=".7" stroke-width="1"/>`;
+const tag=(k,x,y)=>`<rect x="${x}" y="${y}" width="44" height="10" rx="3" fill="var(--${k})"/><text x="${x+22}" y="${y+7.3}" font-size="6.6" font-weight="700" text-anchor="middle" fill="${k=='amarillo'?'#1d1600':'#fff'}" font-family="Figtree">${SEC[k]}</text>`;
+$('#map').innerHTML=`
+<rect x="78" y="18" width="368" height="356" rx="6" fill="#0c211b"/>
+<rect x="95" y="25" width="337" height="155" rx="3" fill="#10291f"/>
+<rect x="95" y="188" width="337" height="58" rx="3" fill="#0f2620"/>
+<rect x="95" y="250" width="337" height="108" rx="3" fill="#0f2620"/>
+<rect x="354" y="65" width="16" height="113" rx="2" fill="#7a4a26"/><rect x="414" y="27" width="16" height="151" rx="2" fill="#7a4a26"/>
+<rect x="2" y="50" width="76" height="56" rx="5" fill="#1a1206" stroke="var(--cocina)" stroke-width="1.5"/>
+<text x="40" y="68" font-size="10" font-weight="700" text-anchor="middle" fill="#ff9a4a" font-family="Figtree">Cocina</text>
+<text x="40" y="80" font-size="6.5" text-anchor="middle" fill="#cfa47a" font-family="Figtree">pase: Alan</text>
+<g id="plates"></g>
+<rect x="212" y="378" width="84" height="30" rx="5" fill="#062033" stroke="#21b4ee" stroke-width="1.5"/>
+<text x="254" y="397" font-size="10" font-weight="700" text-anchor="middle" fill="#7fd6ff" font-family="Figtree">Barra</text>
+<rect x="177" y="196" width="194" height="44" rx="4" fill="none" stroke="#3d4845" stroke-dasharray="4 3"/>
+<text x="274" y="221" font-size="8" text-anchor="middle" fill="#7d958c" font-family="Figtree">Mesas largas: no se usan</text>
+${zone('morado',113,31,104,127)}${zone('amarillo',233,31,102,127)}
+${zone('rojo',100,256,106,96)}${zone('azul',210,256,106,96)}${zone('verde',320,256,106,96)}
+${G.map(groupSvg).join('')}
+${tag('morado',116,19)}${tag('amarillo',236,19)}${tag('rojo',131,250)}${tag('azul',241,250)}${tag('verde',351,250)}
+<g id="agents"></g>`;
+
+/* agents */
+const ag=$('#agents');
+for(const w of W){const e=document.createElementNS(NS,'g');e.innerHTML=`<circle r="6.4" fill="var(--${w.s})" stroke="#081410" stroke-width="1.2"/><text y="2.2" font-size="5.6" font-weight="700" text-anchor="middle" fill="${w.s=='amarillo'?'#1d1600':'#fff'}" font-family="Figtree">${w.i}</text>`;ag.appendChild(e);w.el=e}
+
+/* simulation */
+const corridor=105;
+const target=x=>{const[w]=dims(x.t);return[x.x-w/2-10,x.y]};
+const route=(w,x)=>{const t=target(x);return[w.home,[corridor,w.home[1]],[corridor,t[1]],t]};
+const plen=p=>p.slice(1).reduce((a,q,i)=>a+Math.hypot(q[0]-p[i][0],q[1]-p[i][1]),0);
+const at=(p,f)=>{let d=Math.max(0,Math.min(1,f))*plen(p);for(let i=1;i<p.length;i++){const s=Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);if(d<=s){const u=s?d/s:0;return[p[i-1][0]+(p[i][0]-p[i-1][0])*u,p[i-1][1]+(p[i][1]-p[i-1][1])*u]}d-=s}return p.at(-1)};
+const M_PER_U=.095,V=.9,PICK=10,SERVE=5,INIT=30;
+const start={};{let c=0;for(const k of ORD){start[k]=c;c+=pax(k)}}
+
+function makeSim(rate){
+ const s={t:0,rate,picked:{},served:0,rem:{},done:false,kEnd:(TOTAL-INIT)/rate*60};
+ for(const k of ORD)s.picked[k]=0;
+ for(const x of G){s.rem[x.id]=x.p;x.sv=0}
+ s.a=W.map(w=>({w,st:'wait',left:0,wait:0,walk:0,serve:0,pick:0,trips:0,last:0}));
+ return s}
+const produced=s=>Math.min(TOTAL,INIT+s.rate*s.t/60);
+const avail=(s,k)=>Math.max(0,Math.min(pax(k),produced(s)-start[k]))-s.picked[k];
+function step(s,dt){
+ s.t+=dt;
+ for(const a of s.a){
+  if(a.st==='wait'){
+   const nx=a.w.gs.map(g).find(x=>s.rem[x.id]>0);
+   if(!nx){a.st='done';continue}
+   const need=Math.min(4,s.rem[nx.id]);
+   if(avail(s,a.w.s)>=need){s.picked[a.w.s]+=need;s.rem[nx.id]-=need;a.n=need;a.g=nx;a.st='pick';a.left=PICK;a.trips++;a.p=route(a.w,nx);a.dur=plen(a.p)*M_PER_U/V}
+   else a.wait+=dt;
+   continue}
+  if(a.st==='done')continue;
+  a.left-=dt;
+  if(a.st==='pick'){a.pick+=dt;if(a.left<=0){a.st='go';a.left=a.dur}}
+  else if(a.st==='go'){a.walk+=dt;if(a.left<=0){a.st='serve';a.left=a.n*SERVE}}
+  else if(a.st==='serve'){a.serve+=dt;if(a.left<=0){a.g.sv+=a.n;s.served+=a.n;a.last=s.t;a.st='back';a.left=a.dur;paintGroup(a.g)}}
+  else if(a.st==='back'){a.walk+=dt;if(a.left<=0){a.st='wait'}}
+ }
+ if(s.served>=TOTAL)s.done=true}
+function pos(a){
+ if(a.st==='go')return at(a.p,1-a.left/a.dur);
+ if(a.st==='serve')return a.p.at(-1);
+ if(a.st==='back')return at(a.p,a.left/a.dur);
+ return a.w.home}
+function paintGroup(x){for(let i=0;i<x.seats;i++){const c=document.getElementById(`s-${x.id}-${i}`);if(c)c.setAttribute('fill',i<x.sv?`var(--${x.s})`:'#3d4845')}}
+function resetPaint(){for(const x of G){x.sv=0;paintGroup(x)}}
+const fmt=sec=>{const t=21*60+45+Math.floor(sec/60);return `${Math.floor(t/60)%24}:${String(t%60).padStart(2,'0')}`};
+const mm=sec=>(sec/60).toFixed(1).replace('.',',');
+
+const pl=$('#plates');
+function drawPlates(n){const k=Math.min(30,Math.round(n));let h='';for(let i=0;i<k;i++)h+=`<circle cx="${8+(i%10)*6.6}" cy="${88+Math.floor(i/10)*6}" r="2.4" fill="#f3e6cf" stroke="#ff9a4a" stroke-width=".5"/>`;pl.innerHTML=h}
+function draw(s){
+ for(const a of s.a){const[x,y]=pos(a);a.w.el.setAttribute('transform',`translate(${x.toFixed(1)},${y.toFixed(1)})`)}
+ const ready=Math.max(0,Math.floor(produced(s))-Object.values(s.picked).reduce((x,y)=>x+y,0));
+ $('#clock').textContent=fmt(s.t);$('#ready').textContent=ready;$('#served').textContent=`${s.served} / ${TOTAL}`;drawPlates(ready)}
+
+function report(s){
+ const end=Math.max(...s.a.map(a=>a.last)),tw=s.a.reduce((x,a)=>x+a.wait,0),tt=s.a.reduce((x,a)=>x+a.last,0);
+ $('#fEnd').textContent=fmt(end);
+ $('#rTitle').textContent=`Fondo servido a las ${fmt(end)}; la sala pasa el ${Math.round(tw/tt*100)} % del tiempo esperando a cocina`;
+ $('#rLead').textContent=`Cocina a ${s.rate} platos por minuto. Verde sale primero y camina más; Morado espera su turno. Alan llama un sector a la vez.`;
+ const max=end;
+ $('#rows').innerHTML=s.a.map(a=>{const w=a.w,parts=[[a.walk,'var(--mint)'],[a.serve,'#8fd8bd'],[a.pick,'#c9a13b'],[a.wait,'#3a5a50']];const tot=a.walk+a.serve+a.pick+a.wait;const sc=a.last/max;
+  return `<div class="row"><span style="color:var(--${w.s})">${w.n}<small>${SEC[w.s]}, ${w.gs.reduce((x,id)=>x+g(id).p,0)} platos, ${a.trips} viajes</small></span><div class="stk" style="width:${(sc*100).toFixed(1)}%">${parts.map(p=>`<i style="width:${(p[0]/tot*100).toFixed(1)}%;background:${p[1]}"></i>`).join('')}</div><em>${fmt(a.last)}<small>${mm(a.wait)} min esperando</small></em></div>`}).join('')}
+
+function headless(rate){const s=makeSim(rate);while(!s.done&&s.t<3600)step(s,.5);return s}
+
+let rate=10,raf=0;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function run(){
+ cancelAnimationFrame(raf);resetPaint();
+ const s=makeSim(rate);
+ if(reduce){while(!s.done&&s.t<3600)step(s,.5);draw(s);report(s);return}
+ report(headless(rate));resetPaint();
+ let last=0;const SPEED=60;
+ const tick=ts=>{if(!last)last=ts;let dt=Math.min(.1,(ts-last)/1000)*SPEED;last=ts;while(dt>0&&!s.done){const d=Math.min(.5,dt);step(s,d);dt-=d}draw(s);if(!s.done)raf=requestAnimationFrame(tick)};
+ raf=requestAnimationFrame(tick)}
+
+/* bulbs */
+{let h='<path d="M0 8 Q300 40 600 14 T1200 10" fill="none" stroke="#3b5a4f" stroke-width="2"/>';for(let k=0;k<24;k++){const x=25+k*48,y=8+16*Math.sin((k/23)*Math.PI*1.6)+8;h+=`<line x1="${x}" y1="${y-10}" x2="${x}" y2="${y+6}" stroke="#3b5a4f" stroke-width="1.5"/><circle class="glow" cx="${x}" cy="${y+14}" r="7" fill="#ffd27a"/><circle cx="${x}" cy="${y+14}" r="14" fill="#ffd27a" opacity=".12"/>`}$('#bulbs').innerHTML=h}
+/* static sections */
+const ST=[['20:00','Recepción','Templo'],['20:15','Cóctel con DJ','Templo'],['21:30','Pasan al salón','Guiados por sector'],['21:45','Fondo','Banda de jazz'],['22:45','Café o bajativo','Salón'],['23:00','Destilados','2 rondas, DJ'],['00:30','Casa de Salud','Cierre cotizado 02:00']];
+$('#stops').innerHTML=ST.map(s=>`<div><b>${s[0]}</b>${s[1]}<br><small>${s[2]}</small></div>`).join('');
+const ROLE={morado:'Cóctel: bandejeo de bocados.',amarillo:'Cóctel: bandejeo de bocados.',rojo:'Cóctel: bandejeo de tragos desde barra; la garzona del curso además guía a los invitados al salón desde 21:15.',azul:'Cóctel: retiro de vasos y loza, reposición.',verde:'Cóctel: recepción en el Templo y montaje final del salón.'};
+const TY={G3:'3 mesas',G2:'2 mesas',G2h:'2 mesas'};
+$('#team').innerHTML=[...ORD].reverse().map(k=>`<div class="sec" style="--c:${COL(k)}"><h3>${SEC[k]}</h3><div class="n">${G.filter(x=>x.s===k).length} grupos, ${pax(k)} personas</div><ul>${W.filter(w=>w.s===k).map(w=>`<li class="${w.tbd?'tbd':''}"><b>${w.tbd?w.n+', por confirmar':w.n}</b><small>${w.gs.map(id=>`${id} (${TY[g(id).t]})`).join(', ')}</small></li>`).join('')}</ul><p>${ROLE[k]}</p></div>`).join('');
+const F=[['21:30 a 21:45','Cada pareja sienta su sector según las tarjetas, con el color del plato marcado.'],['21:45 en adelante','El fondo sale por sector. Ninguna mesa queda servida a medias.'],['Mientras comen','Cada garzón anota quién quiere café y quién bajativo.'],['22:30 a 22:40','Retiro por mesa completa. El postre sale emplatado en frío.'],['22:45','Café o bajativo según lo anotado.'],['23:00','Destilados: 2 rondas, con ficha o marca por persona.']];
+$('#flow').innerHTML=F.map(f=>`<li><b>${f[0]}</b><small>${f[1]}</small></li>`).join('');
+const QS=[
+ ['montar','¿Servimos 5 minutos antes del paso de César?','Hay que acordar el momento exacto con él.'],
+ ['mesas2','¿Traemos 5 mesas o rearmamos con 56? ¿Usamos las mesas con banquillos?','Faltan 5 mesas para el armado actual.',1],
+ ['juntos','¿Quiénes se sientan juntos?','Para las tarjetas y el plano de ubicación.'],
+ ['vege','¿Quiénes son vegetarianos y qué fondo pide cada uno?','Cocina arma la fila por sector con eso.',1],
+ ['vip','¿Quiénes son los invitados importantes?','Se sirven primero, cerca del escenario.'],
+ ['alergias','¿Alergias o celíacos?','El salmón lleva mariscos y el vegetariano, maní.'],
+ ['vino','¿Va vino en la cena? ¿2 o 3 destilados?','La cotización y barra no coinciden.',1],
+ ['extra','¿Quién paga el consumo extra?','La empresa o cada invitado.'],
+ ['programa','¿Cuál es el programa de César?','Discursos, brindis y premios, con hora.'],
+ ['cierre','¿A qué hora termina?','Cotización: 02:00. Itinerario: 00:30 a Casa de Salud.'],
+ ['autos','¿Cuántos vienen en auto?','Se estimaron 70.'],
+ ['cliente','¿El cliente trae decoración o torta?','Quién la trae y a qué hora se monta.'],
+ ['datos','¿Datos de la empresa y anticipo?','Para formalizar la cotización.'],
+ ['propina','¿Va con propina?','Incluida, sugerida o libre; quién la paga.']
+];
+const D=[
+ ['ritmo','Ritmo real de cocina','Tomi cronometra 10 platos de prueba.',1],
+ ['tomi','Propuesta de cocina','Cantidades de bocados por persona.'],
+ ['mesas','5 mesas físicas más','Hay 56 y se usan 61: traer 5 del Templo o arrendar (ideal 7), o rearmar en 2 grupos de 8 y 25 de 6.',1],
+ ['fila','Bocados y fila inicial','Quién saca bocados al Templo y quién arma los 30 fondos.'],
+ ['tragos','Control de tragos','Fichas o pulsera por persona.'],
+ ['pasos','Distancias reales','Contar pasos del pase a cada sector.'],
+ ['postre','Postre','Definirlo para el menú del equipo.'],
+ ['citacion','Citación','Hora de llegada del equipo y del montaje.'],
+ ['xx','Refuerzos','Confirmar a la prima y la hermana de Fernanda y a las garzonas del curso de Angelina antes del jueves.'],
+ ['atril','Atriles y carro de servicio','Un atril por sector; ver arriendo del carro.'],
+ ['parking','Estacionamiento en Caupolicán','En OpenStreetMap figura como calle de convivencia; contar cupos reales.']
+];
+let qdone={};try{qdone=JSON.parse(localStorage.getItem('cena18-dudas')||'{}')}catch(e){}
+const item=x=>`<li class="${qdone[x[0]]?'ok':''}"><input type="checkbox" id="q-${x[0]}" ${qdone[x[0]]?'checked':''}><label for="q-${x[0]}" class="${x[3]?'u':''}">${x[1]}<small>${x[2]}</small></label></li>`;
+$('#qs').innerHTML=QS.map(item).join('');$('#todo').innerHTML=D.map(item).join('');
+document.querySelectorAll('.pl').forEach(u=>u.addEventListener('change',e=>{const id=e.target.id.slice(2);qdone[id]=e.target.checked;e.target.closest('li').classList.toggle('ok',e.target.checked);try{localStorage.setItem('cena18-dudas',JSON.stringify(qdone))}catch(err){}}));
+
+/* parking (coordenadas trazadas desde la captura de Google Maps) */
+const xc=y=>318-(y-330)*.031;
+const VC=(side,y1,y2)=>({a:[xc(y1)+side*7,y1],b:[xc(y2)+side*7,y2],c:null});
+const H=(cy,side,x1,x2)=>({a:[x1,cy+side*7],b:[x2,cy+side*7],c:cy});
+const GU=[
+ {n:'Cristian',i:'Cr',c:'#ff8a3d',z:'Argentina hacia el oriente, en el primer tramo desde Caupolicán',f:'Fichas 1 a 24',N:24,
+  lines:[H(747,-1,325,520),H(747,1,325,520)],
+  loop:[[312,734],[526,734],[526,760],[314,760]]},
+ {n:'Edgar',i:'Ed',c:'#e14fd0',z:'Caupolicán entre Brasil y Argentina, frente a Crápula y el acceso',f:'Fichas 25 a 47',N:23,
+  lines:[VC(-1,502,596),VC(-1,636,808),VC(1,424,562),VC(1,590,733)],
+  loop:[[xc(500)-15,500],[xc(810)-15,810],[xc(810)+15,810],[xc(425)+15,425]]},
+ {n:'Jonathan',i:'Jo',c:'#4fc3f7',z:'Brasil hacia el poniente y Zulaica, en el primer tramo desde Caupolicán',f:'Fichas 48 a 70',N:23,
+  lines:[H(488,-1,110,288),H(488,1,110,288),H(576,-1,328,505),H(576,1,328,505)],
+  loop:[[106,475],[300,477],[322,562],[510,562],[510,590],[320,590],[304,501],[106,501]]}
+];
+const SL=15,CARC=['#c9d3cf','#7f8c88','#4a6fa5','#a33b3b','#d9d9d9','#56636b','#8c6d4f'];
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const cars=[];
+GU.forEach((u,gi)=>{const slots=[];for(const l of u.lines){const L=Math.hypot(l.b[0]-l.a[0],l.b[1]-l.a[1]),n=Math.floor(L/SL);for(let k=0;k<n;k++){const f=(k+.5)/n;slots.push({x:l.a[0]+(l.b[0]-l.a[0])*f,y:l.a[1]+(l.b[1]-l.a[1])*f,c:l.c})}}
+ for(let k=0;k<u.N;k++){const s=slots[Math.floor(k*slots.length/u.N)];const t=Math.max(0,Math.min(58,15+22*(rnd()+rnd()-1)+(rnd()<.2?25*rnd():0)));
+  let entry,lane;if(s.c===null){entry=s.y<620?[xc(360),360]:[xc(880),880];lane=[xc(s.y),s.y]}else{entry=[s.x<300?-12:592,s.c];lane=[s.x,s.c]}
+  cars.push({g:gi,s:[s.x,s.y],t,p:[entry,lane,[s.x,s.y]],v:s.c===null,col:CARC[Math.floor(rnd()*CARC.length)]})}});
+cars.sort((a,b)=>a.t-b.t);
+const road=(x1,y1,x2,y2,w=20)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#2f3633" stroke-width="${w}" stroke-linecap="butt"/>`;
+const lbl=(x,y,t,r=0)=>`<text x="${x}" y="${y}" font-size="10" font-weight="700" text-anchor="middle" fill="#b9c4c0" font-family="Figtree"${r?` transform="rotate(${r} ${x} ${y})"`:''}>${t}</text>`;
+$('#smap').innerHTML=`<rect x="0" y="360" width="580" height="520" fill="#17251f"/>
+${road(0,488,xc(488),488)}${road(xc(411),411,580,411)}${road(xc(576),576,580,576)}${road(xc(747),747,580,747)}${road(0,820,xc(820),820)}${road(190,747,190,820,12)}
+${road(xc(355),355,xc(885),885,22)}
+<rect x="206" y="503" width="86" height="40" rx="3" fill="#2a2140" stroke="#9b7fd6" stroke-width="1.2"/>
+<text x="249" y="526" font-size="9" font-weight="700" text-anchor="middle" fill="#cbb8f2" font-family="Figtree">Casa de Salud</text>
+<rect x="186" y="586" width="110" height="56" rx="3" fill="#123f30" stroke="var(--mint)" stroke-width="1.8"/>
+<text x="240" y="610" font-size="12" font-weight="700" text-anchor="middle" fill="var(--mint)" font-family="Figtree">Crápula</text>
+<text x="240" y="624" font-size="8" text-anchor="middle" fill="#9fbdb1" font-family="Figtree">Caupolicán 1661</text>
+<rect x="291" y="603" width="6" height="26" rx="1.5" fill="var(--mint)"/>
+${lbl(45,472,'Brasil')}${lbl(545,395,'Brasil')}${lbl(545,561,'Zulaica')}${lbl(545,731,'Argentina')}${lbl(55,804,'Argentina')}
+${lbl(xc(680)+22,680,'Caupolicán',-90)}${lbl(xc(470)+22,470,'Caupolicán',-90)}
+${GU.map(u=>`<polygon points="${u.loop.map(p=>p.map(v=>v.toFixed(0)).join(',')).join(' ')}" fill="none" stroke="${u.c}" stroke-opacity=".35" stroke-dasharray="3 4" stroke-width="1.3"/>`).join('')}
+<g id="carsG"></g><g id="guardG"></g>`;
+const cg=$('#carsG');
+for(const c of cars){const e=document.createElementNS(NS,'rect');const w=c.v?6:13,h=c.v?13:6;e.setAttribute('width',w);e.setAttribute('height',h);e.setAttribute('rx','2');e.setAttribute('fill',c.col);e.setAttribute('stroke',GU[c.g].c);e.setAttribute('stroke-width','0');e.style.opacity=0;c.el=e;c.w=w;c.h=h;cg.appendChild(e)}
+const gg=$('#guardG');
+for(const u of GU){const e=document.createElementNS(NS,'g');e.innerHTML=`<circle r="11" fill="${u.c}" opacity=".2"/><circle r="6.5" fill="${u.c}" stroke="#081410" stroke-width="1.2"/><text y="2.4" font-size="6" font-weight="700" text-anchor="middle" fill="#081410" font-family="Figtree">${u.i}</text>`;gg.appendChild(e);u.el=e;u.loopP=[...u.loop,u.loop[0]]}
+$('#guards').innerHTML=GU.map((u,k)=>`<div class="gd" style="--c:${u.c}"><h3>${u.n}</h3><div class="z">${u.z}. ${u.f}.</div><div class="cnt"><b id="gc${k}">0</b><small>de ${u.N} autos registrados</small></div><div class="bar"><i id="gb${k}"></i></div></div>`).join('');
+const cnt=[0,0,0];
+function placeCar(c,f){const[x,y]=at(c.p,f);c.el.setAttribute('x',(x-c.w/2).toFixed(1));c.el.setAttribute('y',(y-c.h/2).toFixed(1))}
+function gDraw(m,real){
+ let parked=0;cnt.fill(0);
+ for(const c of cars){const f=(m-c.t)/1.6;if(f<0){c.el.style.opacity=0;continue}c.el.style.opacity=1;placeCar(c,Math.min(1,f));if(f>=1){parked++;cnt[c.g]++;c.el.setAttribute('stroke-width','1.3')}else c.el.setAttribute('stroke-width','0')}
+ const t=19*60+45+Math.floor(Math.min(m,60));$('#gclock').textContent=`${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`;$('#gcars').textContent=`${parked} / 70`;
+ GU.forEach((u,k)=>{$('#gc'+k).textContent=cnt[k];$('#gb'+k).style.width=(cnt[k]/u.N*100)+'%';const per=plen(u.loopP)/38;const f=((real/1000)%per)/per;const[x,y]=at(u.loopP,(f+k*.33)%1);u.el.setAttribute('transform',`translate(${x.toFixed(1)},${y.toFixed(1)})`)})}
+let graf=0,g0=0;
+function gRun(){cancelAnimationFrame(graf);g0=0;
+ if(reduce){gDraw(62,0);return}
+ const tick=ts=>{if(!g0)g0=ts;const real=ts-g0;gDraw(real/1000/0.3,real);graf=requestAnimationFrame(tick)};graf=requestAnimationFrame(tick)}
+$('#gplay').addEventListener('click',gRun);
+gRun();
+
+/* comparison + questions */
+const CMP=[
+ ['Cóctel','2 tragos de coctelería por persona','1 a 2 cócteles por persona en 1 h 15 min. Como el cliente pagó 2, hay que preparar 330','add','Barra calcula menos'],
+ ['Vino en la cena','No incluye vino','1 a 2 copas por persona, tinto o blanco, de 100 a 150 ml','no','Choca'],
+ ['Destilados','2 por persona','2 a 3 por persona en 1 h 30 min','no','Choca'],
+ ['Café o bajativo','1 por persona','Shots y loza arrendados','ok','Coincide'],
+ ['Agua','No la menciona','Copa de agua montada y una jarra por mesa (22)','add','Agregado de barra'],
+ ['Duración del cóctel','20:15 a 21:30','1 h 15 min','ok','Coincide'],
+ ['Rondas post cena','23:00 a 00:30, con evento hasta 02:00','1 h 30 min','ok','Coincide'],
+ ['Copas y vasos','No lo detalla','Arriendo y compra de copas ya calculados; vasos del bar','add','Agregado de barra'],
+ ['Carro de servicio','No lo detalla','Evaluar arriendo para café y retiro de platos','add','Por decidir']
+];
+$('#cmpRows').innerHTML=CMP.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td><span class="st ${r[3]}">${r[4]}</span></td></tr>`).join('');
+for(const c of document.querySelectorAll('.stack td')){c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex].textContent}
+
+document.querySelectorAll('[data-r]').forEach(b=>b.addEventListener('click',()=>{rate=+b.dataset.r;document.querySelectorAll('[data-r]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));$('.facts div:nth-child(3) small').textContent=`fondo servido con cocina a ${rate}/min`;run()}));
+$('#play').addEventListener('click',run);
+run();
+}
+</script>
+</body>
+</html>
